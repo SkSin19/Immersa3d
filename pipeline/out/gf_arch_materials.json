@@ -1,0 +1,65 @@
+{
+ "GF_Wall": {
+  "color": [
+   0.86,
+   0.85,
+   0.82,
+   1
+  ],
+  "kind": "surface"
+ },
+ "GF_Column": {
+  "color": [
+   0.9,
+   0.9,
+   0.88,
+   1
+  ],
+  "kind": "surface"
+ },
+ "GF_Glass": {
+  "color": [
+   0.6,
+   0.7,
+   0.72,
+   0.3
+  ],
+  "kind": "glass"
+ },
+ "GF_Mullion": {
+  "color": [
+   0.12,
+   0.12,
+   0.13,
+   1
+  ],
+  "kind": "surface"
+ },
+ "GF_SignBand": {
+  "color": [
+   0.08,
+   0.08,
+   0.09,
+   1
+  ],
+  "kind": "surface"
+ },
+ "GF_ShopFloor": {
+  "color": [
+   0.75,
+   0.73,
+   0.7,
+   1
+  ],
+  "kind": "surface"
+ },
+ "GF_CorridorFloor": {
+  "color": [
+   0.85,
+   0.84,
+   0.82,
+   1
+  ],
+  "kind": "surface"
+ }
+}

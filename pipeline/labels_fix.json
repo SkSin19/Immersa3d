@@ -1,0 +1,6 @@
+{
+ "_note": "Manual corrections of OCR labels, keyed by region id (checked by eye against the deck plan).",
+ "45": "C-06", "47": "C-04", "61": "A-05", "70": "B-20", "73": "B-23",
+ "82": "B-18", "86": "B-17", "89": "B-16", "93": "B-33", "94": "B-34",
+ "95": "B-35", "96": "B-36", "117": "B-07", "123": "B-01"
+}

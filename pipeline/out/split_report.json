@@ -1,0 +1,1255 @@
+{
+ "cut_z": 5.8,
+ "report": {
+  "below": {
+   "meshes": 40,
+   "tris": 21519
+  },
+  "above": {
+   "meshes": 105,
+   "tris": 5413584
+  }
+ },
+ "materials": {
+  "Concrete_06_1K": {
+   "color": [
+    0.5804,
+    0.5569,
+    0.5137,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "mat1": {
+   "color": [
+    0.6431,
+    0.698,
+    0.7333,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "mat2": {
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "D07_Ochre_Flame": {
+   "color": [
+    0.6,
+    0.4196,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "G06_Jade_Sprout": {
+   "color": [
+    0.0,
+    0.8,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "auto_4": {
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "auto": {
+   "color": [
+    1.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "auto_9": {
+   "color": [
+    1.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "auto_1": {
+   "color": [
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "M05_Graphite_Haze": {
+   "color": [
+    0.4471,
+    0.4471,
+    0.4471,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "A08_Garnet_Shadow": {
+   "color": [
+    0.4,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "L06_Crimson_Glow": {
+   "color": [
+    0.8,
+    0.0,
+    0.4,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "L07_Raspberry_Rush": {
+   "color": [
+    0.6,
+    0.0,
+    0.298,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "J03_Orchid_Glow": {
+   "color": [
+    0.698,
+    0.3961,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "J04_Amethyst_Spark": {
+   "color": [
+    0.5961,
+    0.1922,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "I02_Moonlit_Azure": {
+   "color": [
+    0.6,
+    0.6,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Wood_Planks_01_1K": {
+   "color": [
+    0.2706,
+    0.2627,
+    0.2471,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "I08_Inkstorm": {
+   "color": [
+    0.0,
+    0.0,
+    0.4,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "D08_Bronzed_Mustard": {
+   "color": [
+    0.4,
+    0.2902,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Soil_04_1K": {
+   "color": [
+    0.5961,
+    0.5725,
+    0.3451,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Color_A05": {
+   "color": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Tile_Exterior_08_1K": {
+   "color": [
+    0.2431,
+    0.2353,
+    0.1843,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Cladding_Stucco_White": {
+   "color": [
+    0.7843,
+    0.7843,
+    0.7843,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Blinds_Vertical_Stripe_Gray": {
+   "color": [
+    0.298,
+    0.298,
+    0.298,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "B04_Peach_Ember": {
+   "color": [
+    1.0,
+    0.3961,
+    0.1961,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "M08_Obsidian_Black": {
+   "color": [
+    0.1176,
+    0.1176,
+    0.1176,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Fabric_08_1K1": {
+   "color": [
+    0.9882,
+    0.498,
+    0.498,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "B03_Apricot_Glow": {
+   "color": [
+    1.0,
+    0.549,
+    0.3961,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Marble_01_1K": {
+   "color": [
+    0.902,
+    0.8667,
+    0.8275,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "H02_Aqua_Frost": {
+   "color": [
+    0.6941,
+    0.5216,
+    0.6118,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Concrete_02_1K": {
+   "color": [
+    0.5725,
+    0.5569,
+    0.5255,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Asphalt_01_1K": {
+   "color": [
+    0.3098,
+    0.2549,
+    0.2078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "G08_Forest_Moss": {
+   "color": [
+    0.0,
+    0.4,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "D07_Ochre_Flame1": {
+   "color": [
+    0.0706,
+    0.1843,
+    0.298,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Tile_Exterior_07_1K": {
+   "color": [
+    0.1882,
+    0.1176,
+    0.098,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Roofing_02_1K": {
+   "color": [
+    0.698,
+    0.5882,
+    0.4314,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Roofing_04_1K": {
+   "color": [
+    0.6471,
+    0.4667,
+    0.4745,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Marble_20_1K": {
+   "color": [
+    0.2235,
+    0.2863,
+    0.2824,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Tile_Interior_14_1K": {
+   "color": [
+    0.0824,
+    0.0588,
+    0.0824,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Wicker_07_1K": {
+   "color": [
+    0.4431,
+    0.4118,
+    0.3333,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Plastic_02_1K": {
+   "color": [
+    0.0235,
+    0.0275,
+    0.0314,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Steel_grey": {
+   "color": [
+    0.5569,
+    0.5569,
+    0.5569,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Metal_10_1K1": {
+   "color": [
+    0.7686,
+    0.6863,
+    0.4824,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "A03_Pink_Ember": {
+   "color": [
+    1.0,
+    0.3961,
+    0.3961,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Leather_06_1K1": {
+   "color": [
+    0.4902,
+    0.3294,
+    0.2314,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Wood_Veneer_15_1K": {
+   "color": [
+    0.4039,
+    0.2706,
+    0.1765,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Wood_Square_Tile_02_1": {
+   "color": [
+    0.6275,
+    0.5922,
+    0.6078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "140": {
+   "color": [
+    0.2,
+    0.1961,
+    0.1922,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Metal_Cladding_01_1K": {
+   "color": [
+    0.2588,
+    0.4549,
+    0.6667,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Cinder_Block": {
+   "color": [
+    0.749,
+    0.7216,
+    0.6706,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "118": {
+   "color": [
+    0.2784,
+    0.0275,
+    0.1843,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "A02_Rose_Quartz1": {
+   "color": [
+    0.3137,
+    0.3882,
+    0.4157,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Brick_14_1K": {
+   "color": [
+    0.1216,
+    0.1176,
+    0.1176,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Metal_10_1K": {
+   "color": [
+    0.7686,
+    0.4157,
+    0.1137,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Fabric_13_1K": {
+   "color": [
+    0.6824,
+    0.7686,
+    0.8078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "H07_Deep_Teal": {
+   "color": [
+    0.0,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "J08_Twilight_Plum": {
+   "color": [
+    0.2,
+    0.0,
+    0.4,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "K08_Violet_Crush": {
+   "color": [
+    0.4,
+    0.0,
+    0.4,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "H08_Emerald_Abyss": {
+   "color": [
+    0.0,
+    0.4,
+    0.4,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Glass_Basic_01": {
+   "color": [
+    0.6314,
+    0.6784,
+    0.7294,
+    0.5
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "C01_Vanilla_Cream": {
+   "color": [
+    1.0,
+    0.902,
+    0.8078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "A02_Rose_Quartz": {
+   "color": [
+    1.0,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Glass_Safety_01": {
+   "color": [
+    0.8,
+    0.9216,
+    0.9569,
+    0.25
+   ],
+   "kind": "glass",
+   "textured": true
+  },
+  "Tile_Interior_14_1K1": {
+   "color": [
+    0.3843,
+    0.6549,
+    0.7137,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "37": {
+   "color": [
+    0.0863,
+    0.0863,
+    0.0863,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "C04_Amber_Sunshine": {
+   "color": [
+    1.0,
+    0.5961,
+    0.1922,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Plywood_01_1K": {
+   "color": [
+    0.4902,
+    0.3765,
+    0.251,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "I03_Bluebell_Mist": {
+   "color": [
+    0.3961,
+    0.3961,
+    1.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Glass_Sky_Reflection_01": {
+   "color": [
+    0.2745,
+    0.2784,
+    0.302,
+    0.29
+   ],
+   "kind": "glass",
+   "textured": true
+  },
+  "B08_Burnt_Sienna": {
+   "color": [
+    0.4,
+    0.098,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "M09_Shadow_Night": {
+   "color": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "A03_Pink_Ember1": {
+   "color": [
+    0.6941,
+    0.3804,
+    0.5647,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "ThomThom_ShoesRubber1": {
+   "color": [
+    0.0588,
+    0.0588,
+    0.0588,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Polished_Concrete_New": {
+   "color": [
+    0.6196,
+    0.6196,
+    0.6275,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Translucent_Glass_Blue": {
+   "color": [
+    0.0353,
+    0.2196,
+    0.2078,
+    0.1
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "Metal_Aluminum_Anodized": {
+   "color": [
+    0.0863,
+    0.098,
+    0.1098,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Thin_glass": {
+   "color": [
+    0.251,
+    0.5647,
+    0.5647,
+    0.31
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "Selant_color": {
+   "color": [
+    0.3647,
+    0.2196,
+    0.1725,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "117": {
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    0.5
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "119": {
+   "color": [
+    0.2078,
+    0.3569,
+    0.3216,
+    0.29
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "Metal_Seamed": {
+   "color": [
+    0.4863,
+    0.4863,
+    0.4863,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Plaster_02_1K": {
+   "color": [
+    0.8471,
+    0.8392,
+    0.8314,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "K08_Violet_Crush1": {
+   "color": [
+    0.2706,
+    0.1255,
+    0.2706,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "194": {
+   "color": [
+    0.498,
+    0.5137,
+    0.5373,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "0029_BlanchedAlmond": {
+   "color": [
+    0.4863,
+    0.4863,
+    0.4863,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Polished_Concrete_Old_1": {
+   "color": [
+    0.4078,
+    0.4078,
+    0.4078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "C03_Honey_Glow": {
+   "color": [
+    1.0,
+    0.698,
+    0.3961,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Glass_Sky_Reflection_1": {
+   "color": [
+    0.4941,
+    0.5412,
+    0.7176,
+    0.66
+   ],
+   "kind": "glass",
+   "textured": true
+  },
+  "Glass_Basic_1": {
+   "color": [
+    0.6314,
+    0.6784,
+    0.7294,
+    0.25
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "Glass_Basic_2": {
+   "color": [
+    0.3804,
+    0.4078,
+    0.4392,
+    0.54
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "121": {
+   "color": [
+    0.4863,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Brick_10_1K1": {
+   "color": [
+    0.8902,
+    0.4745,
+    0.1059,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "E03_Spring_Dew": {
+   "color": [
+    0.7804,
+    0.7843,
+    0.7843,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "G04_Lime_Spark": {
+   "color": [
+    0.6471,
+    0.5765,
+    0.5804,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Fabric_08_1K": {
+   "color": [
+    0.6471,
+    0.5255,
+    0.5373,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "ctenanthe_burle_marxii": {
+   "color": [
+    0.4471,
+    0.6078,
+    0.3373,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "standart_stem": {
+   "color": [
+    0.2784,
+    0.4314,
+    0.1922,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "ASDFSDF0AS5FD0A15601SA60R1E6W0R16W50106ASD1FA1DF5A0D1F5ASW56_4": {
+   "color": [
+    0.3059,
+    0.2627,
+    0.0471,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Color_F07": {
+   "color": [
+    0.8235,
+    0.8549,
+    0.7412,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Peace_Lilly": {
+   "color": [
+    0.349,
+    0.498,
+    0.2,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "SansevieriaLaurentii10x": {
+   "color": [
+    0.7686,
+    0.7765,
+    0.7373,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "BANANA_BIG1": {
+   "color": [
+    0.2627,
+    0.3765,
+    0.1216,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "BANANA_BIG_BACK1": {
+   "color": [
+    0.2627,
+    0.3333,
+    0.1765,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "BANANA_BIG_STVOL1": {
+   "color": [
+    0.3176,
+    0.4039,
+    0.1765,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "BANANA_BIG_STVOL_1": {
+   "color": [
+    0.3647,
+    0.3255,
+    0.2078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Color_003": {
+   "color": [
+    0.6078,
+    0.6118,
+    0.6039,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Color_C07": {
+   "color": [
+    0.498,
+    0.4078,
+    0.3059,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "medwhtfern": {
+   "color": [
+    0.498,
+    0.5647,
+    0.4157,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Image1": {
+   "color": [
+    0.5333,
+    0.4863,
+    0.4549,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Image2": {
+   "color": [
+    0.5922,
+    0.4392,
+    0.2863,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Image3": {
+   "color": [
+    0.6314,
+    0.5176,
+    0.3412,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Plaster_06_1K": {
+   "color": [
+    0.5529,
+    0.5294,
+    0.4784,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Image4": {
+   "color": [
+    0.6275,
+    0.5569,
+    0.4667,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "D03_Lemon_Mist": {
+   "color": [
+    1.0,
+    0.8471,
+    0.3961,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "B01_Ivory_Dust": {
+   "color": [
+    1.0,
+    0.851,
+    0.8078,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Asphalt_06_1K": {
+   "color": [
+    0.6431,
+    0.6157,
+    0.5451,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Brick_21_1K": {
+   "color": [
+    0.3765,
+    0.2275,
+    0.1098,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Plywood_08_1K": {
+   "color": [
+    0.7922,
+    0.651,
+    0.4431,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "0135_DarkGray": {
+   "color": [
+    0.3176,
+    0.3176,
+    0.3176,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  },
+  "Translucent_Glass_Gray": {
+   "color": [
+    0.502,
+    0.502,
+    0.502,
+    0.15
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "Tile_Interior_05_1K": {
+   "color": [
+    0.3333,
+    0.2941,
+    0.2627,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Marble_07_1K": {
+   "color": [
+    0.1412,
+    0.1333,
+    0.1412,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": true
+  },
+  "Frosted_Glass": {
+   "color": [
+    0.9843,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "kind": "glass",
+   "textured": false
+  },
+  "C08_Toffee_Ember": {
+   "color": [
+    0.4,
+    0.2,
+    0.0,
+    1.0
+   ],
+   "kind": "surface",
+   "textured": false
+  }
+ }
+}

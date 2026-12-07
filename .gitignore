@@ -1,0 +1,33 @@
+# ---------- client material: confidential and over GitHub's 100 MB limit, share separately ----------
+*.skp
+*.pdf
+
+# ---------- local tools / scratch not part of the showcase ----------
+harness/
+immersa/
+.claude/
+.dist/
+.vs/
+*.log
+
+# ---------- Unreal: generated, rebuilt on every PC ----------
+KBWestWalk/DerivedDataCache/
+KBWestWalk/Intermediate/
+KBWestWalk/Saved/
+KBWestWalk/Build/
+KBWestWalk/.vs/
+KBWestWalk/*.sln
+KBWestWalk/Binaries/**/*.pdb
+KBWestWalk/Binaries/**/*.exp
+KBWestWalk/Binaries/**/*.lib
+KBWestWalk/Platforms/
+
+# ---------- Python pipeline: venv, caches, big intermediates (all regenerable) ----------
+__pycache__/
+*.pyc
+pipeline/.venv/
+pipeline/cache/
+pipeline/cache_bake.log
+pipeline/out/predupe/
+pipeline/out/plan/*.npy
+pipeline/out/kb_import_stamps.json
